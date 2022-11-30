@@ -1,4 +1,4 @@
-# Living Styleguide (deeltaak) 📊
+# Living Styleguide (deeltaak - sprint 4) 📊
 
 [Instructies](https://github.com/fdnd-task/look-and-feel-living-styleguide/blob/main/docs/INSTRUCTIONS.md) voor deze deeltaak.
 
