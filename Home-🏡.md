@@ -1,4 +1,4 @@
-# Deeltaak Living Styleguide 📊
+# Living Styleguide (deeltaak) 📊
 
 [Instructies](https://github.com/fdnd-task/look-and-feel-living-styleguide/blob/main/docs/INSTRUCTIONS.md) voor deze deeltaak.
 
