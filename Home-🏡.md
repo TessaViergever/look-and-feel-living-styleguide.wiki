@@ -68,8 +68,9 @@ Zo wil ik in de toekomst vaker mijn eigen branche updaten met de nieuwe main inf
 
 ### Testen 🩺
 
-- 
--
+- switchen tussen mijn code editor en de live server om te zien hoe mijn changes eruit zien
+
+***
 
 ### Conclusie
 
