@@ -1,4 +1,4 @@
-# Living Styleguide (deeltaak - sprint 4) 🗺 
+# [Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/#) (deeltaak - sprint 4) 🗺 
 
 [Instructies](https://github.com/fdnd-task/look-and-feel-living-styleguide/blob/main/docs/INSTRUCTIONS.md) voor deze deeltaak.
 
@@ -18,7 +18,11 @@ _Deze opdracht is done als:_
 ## Gezamelijke wiki 🤝
 
 Voor de deeltaak "living style guide" hebben we met onze groep de analysefase gedocumenteerd in de wiki.<br>
-Deze staat op het GitHub account van Tolga. Click on the link below to go to onze gezamelijke wiki.<br>
+Deze staat op het GitHub account van Tolga. 
+<br>
+<br>
+Click on the link ↓↓ below ↓↓ to go to onze gezamelijke wiki.
+<br>
 <br>
 https://github.com/Tolga1999/look-and-feel-living-styleguide/wiki/Analyseren
 
